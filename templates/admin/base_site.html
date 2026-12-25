@@ -1,0 +1,32 @@
+{% extends "admin/base_site.html" %}
+
+{% block pretitle %}{{ block.super }}
+    <form style="display: none" id="empty-action-form" method="post">
+        {% csrf_token %}
+    </form>
+    <script>
+        django.jQuery(function ($) {
+            $('.action-link').on('click', function () {
+                $('#empty-action-form').attr('action', this.href).trigger('submit');
+                return false;
+            });
+        });
+    </script>
+{% endblock %}
+
+{% block wpadmin_extrahead %}
+    {{ block.super }}
+    <link rel="icon" type="image/png"
+          href="/static/icons/favicon-32x32.png?v=froj2">
+    <link rel="apple-touch-icon"
+          href="/static/icons/apple-touch-icon.png">
+{% endblock %}
+
+{% block wpadmin_extrastyle %}
+    {{ block.super }}
+    <style>
+        #wpadminbar {
+            border-bottom: 2px solid #ff8a50;
+        }
+    </style>
+{% endblock %}

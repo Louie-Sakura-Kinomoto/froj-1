@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a44"/>
+      <stop offset="50%" stop-color="#ff7043"/>
+      <stop offset="100%" stop-color="#ff5252"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fff3e0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#b73a00" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle with smooth corners -->
+  <rect width="480" height="480" rx="120" fill="url(#bgGrad)"/>
+  
+  <!-- Outer subtle glowing ring -->
+  <rect x="15" y="15" width="450" height="450" rx="105" fill="none" stroke="#ffe0b2" stroke-width="8" opacity="0.4"/>
+
+  <!-- Furry Fox / Wolf Ears behind paw -->
+  <g filter="url(#shadow)">
+    <!-- Left Ear -->
+    <path d="M 120 180 L 175 65 Q 195 50 205 85 L 210 180 Z" fill="#ff7043"/>
+    <path d="M 135 170 L 178 88 Q 190 80 196 102 L 198 170 Z" fill="#ffe0b2"/>
+    <!-- Right Ear -->
+    <path d="M 360 180 L 305 65 Q 285 50 275 85 L 270 180 Z" fill="#ff7043"/>
+    <path d="M 345 170 L 302 88 Q 290 80 284 102 L 282 170 Z" fill="#ffe0b2"/>
+  </g>
+
+  <!-- Furry Paw Print (Main Pad + 4 Toe Pads) -->
+  <g fill="url(#innerGrad)" filter="url(#shadow)">
+    <!-- Center Main Pad (heart/bean shaped) -->
+    <path d="M 240 230
+             C 275 230 330 260 330 315
+             C 330 365 290 395 240 395
+             C 190 395 150 365 150 315
+             C 150 260 205 230 240 230 Z"/>
+
+    <!-- Toe 1 (Far Left) -->
+    <ellipse cx="150" cy="205" rx="32" ry="42" transform="rotate(-28 150 205)"/>
+    <!-- Toe 2 (Center Left) -->
+    <ellipse cx="205" cy="165" rx="33" ry="46" transform="rotate(-10 205 165)"/>
+    <!-- Toe 3 (Center Right) -->
+    <ellipse cx="275" cy="165" rx="33" ry="46" transform="rotate(10 275 165)"/>
+    <!-- Toe 4 (Far Right) -->
+    <ellipse cx="330" cy="205" rx="32" ry="42" transform="rotate(28 330 205)"/>
+  </g>
+
+  <!-- Coding motif on the center pad: cute curly braces or </> -->
+  <g fill="#ff7043">
+    <!-- Left bracket < -->
+    <path d="M 215 300 L 195 315 L 215 330" fill="none" stroke="#ff7043" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Slash / -->
+    <path d="M 248 295 L 232 335" fill="none" stroke="#ff7043" stroke-width="10" stroke-linecap="round"/>
+    <!-- Right bracket > -->
+    <path d="M 265 300 L 285 315 L 265 330" fill="none" stroke="#ff7043" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
